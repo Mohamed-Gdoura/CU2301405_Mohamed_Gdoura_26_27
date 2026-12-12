@@ -1,0 +1,1166 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+School of Computing
+
+\textbf{KH6002CMD Project Discovery}
+
+Project Proposal Portfolio
+
+\textbf{Intelligent Student Companion: A Hybrid AI Assistant for
+University Student Questions}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.3324}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.6676}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Item}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Details}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Student name & Mohamed Gdoura \\
+Student ID & 202301405 \\
+Supervisor & Dr. Nada Gaballah \\
+Second supervisor & Eng. Mostafa Badr \\
+GitHub repository &
+https://github.com/Mohamed-Gdoura/CU2301405\_Mohamed\_Gdoura\_26\_27.git \\
+Submission date & 12 Dec 2026 \\
+\end{longtable}
+
+\hypertarget{declaration-of-originality}{%
+\section{Declaration of Originality}\label{declaration-of-originality}}
+
+I declare that this project is all my own work and has not been copied
+in part or in whole from any other source except where duly
+acknowledged. As such, all use of previously published work (from books,
+journals, magazines, internet etc.) has been acknowledged by citation
+within the main report to an item in the References or Bibliography
+lists. I also agree that an electronic copy of this project may be
+stored and used for the purposes of plagiarism prevention and detection.
+
+\hypertarget{statement-of-copyright}{%
+\subsection{Statement of copyright}\label{statement-of-copyright}}
+
+I acknowledge that the copyright of this project report, and any product
+developed as part of the project, belong to Coventry University.
+Support, including funding, is available to commercialize products and
+services developed by staff and students. Any revenue that is generated
+is split with the inventor/s of the product or service. For further
+information, please see www.coventry.ac.uk/ipr or contact
+ipr@coventry.ac.uk.
+
+\hypertarget{statement-of-ethical-engagement}{%
+\subsection{Statement of ethical
+engagement}\label{statement-of-ethical-engagement}}
+
+I declare that a proposal for this project has been submitted to the
+Coventry University ethics monitoring website
+(https://ethics.coventry.ac.uk/) and that the application number is
+listed below (Note: Projects without an ethical application number will
+be rejected for marking).
+
+Signed: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date:
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (electronic signature is acceptable)
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.3324}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.6676}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Field}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Details}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+First name & Mohamed \\
+Last name & Gdoura \\
+Student ID number & 202301405 \\
+Ethics application number & 86 \\
+Supervisor & Dr. Nada Gaballah \\
+\end{longtable}
+
+\hypertarget{table-of-contents}{%
+\section{Table of Contents}\label{table-of-contents}}
+
+\protect\hyperlink{declaration-of-originality}{Declaration of
+Originality}
+
+\protect\hyperlink{statement-of-copyright}{Statement of copyright}
+
+\protect\hyperlink{statement-of-ethical-engagement}{Statement of ethical
+engagement}
+
+\protect\hyperlink{table-of-contents}{Table of Contents}
+
+\protect\hyperlink{project-proposal}{1 Project Proposal}
+
+\protect\hyperlink{background-and-context}{1.1 Background and Context}
+
+\protect\hyperlink{problem-statement-and-research-gap}{1.2 Problem
+Statement and Research Gap}
+
+\protect\hyperlink{aim-objectives-and-research-questions}{1.3 Aim,
+Objectives and Research Question(s)}
+
+\protect\hyperlink{value-and-beneficiaries}{1.4 Value and Beneficiaries}
+
+\protect\hyperlink{scope-and-deliverables}{1.5 Scope and Deliverables}
+
+\protect\hyperlink{work-packages-and-time-plan}{1.6 Work Packages and
+Time Plan}
+
+\protect\hyperlink{literature-review}{2 Literature Review}
+
+\protect\hyperlink{introduction}{2.1 Introduction}
+
+\protect\hyperlink{ai-assistants-and-digital-services-for-campus-information}{2.2
+AI Assistants and Digital Services for Campus Information}
+
+\protect\hyperlink{grounding-llm-answers-retrieval-tools-and-hybrid-designs}{2.3
+Grounding LLM Answers: Retrieval, Tools and Hybrid Designs}
+
+\protect\hyperlink{evaluation-practices-for-campus-chatbots}{2.4
+Evaluation Practices for Campus Chatbots}
+
+\protect\hyperlink{critical-discussion-and-research-gap}{2.5 Critical
+Discussion and Research Gap}
+
+\protect\hyperlink{conclusion}{2.6 Conclusion}
+
+\protect\hyperlink{methodology}{3 Methodology}
+
+\protect\hyperlink{research-approach}{3.1 Research Approach}
+
+\protect\hyperlink{candidate-methods}{3.2 Candidate Methods}
+
+\protect\hyperlink{chosen-method-and-justification}{3.3 Chosen Method
+and Justification}
+
+\protect\hyperlink{tools-data-and-development-process}{3.4 Tools, Data
+and Development Process}
+
+\protect\hyperlink{evaluation-plan}{3.5 Evaluation Plan}
+
+\protect\hyperlink{ethical-legal-social-and-professional-considerations}{3.6
+Ethical, Legal, Social and Professional Considerations}
+
+\protect\hyperlink{risks-and-mitigation}{3.7 Risks and Mitigation}
+
+\protect\hyperlink{use-of-generative-ai}{Use of Generative AI}
+
+\protect\hyperlink{references}{References}
+
+\protect\hyperlink{appendices}{Appendices}
+
+\protect\hyperlink{appendix-a-project-plan-gantt-chart}{Appendix A
+Project Plan (Gantt Chart)}
+
+\protect\hyperlink{appendix-b-github-repository-and-commit-evidence}{Appendix
+B GitHub Repository and Commit Evidence}
+
+\protect\hyperlink{appendix-c-ethics-application-confirmation}{Appendix
+C Ethics Application Confirmation}
+
+\protect\hyperlink{appendix-d-supervisor-meeting-log-optional}{Appendix
+D Supervisor Meeting Log (optional)}
+
+\hypertarget{project-proposal}{%
+\section{1 Project Proposal}\label{project-proposal}}
+
+\hypertarget{background-and-context}{%
+\subsection{1.1 Background and Context}\label{background-and-context}}
+
+University students regularly need quick answers about their timetable,
+rooms, campus events and regulations, information that is scattered
+across portals, handbooks and notice boards. Chatbots built on large
+language models (LLMs) offer a single point of access, and
+retrieval-augmented generation (RAG) is now the standard way to ground
+their answers in institutional documents (\hyperlink{ref-Swacha-J-2025}{Swacha \& Gracel, 2025)}. Yet
+LLMs can still produce fluent but false answers, known as hallucinations
+(\hyperlink{ref-Huang-L-2025}{Huang et al., 2025)}, which matters when a student acts on a wrong room
+or deadline.
+
+\hypertarget{problem-statement-and-research-gap}{%
+\subsection{1.2 Problem Statement and Research
+Gap}\label{problem-statement-and-research-gap}}
+
+Existing campus chatbots answer only from documents, so they cannot
+reliably answer exact or personal questions such as ``When is my next
+class?'', and their correctness is rarely measured against verified
+answers. The literature review (Section 2.5) found that campus
+assistants retrieve from documents alone (\hyperlink{ref-Neupane-S-2024}{Neupane et al., 2024}; Yafie et
+al., 2026), while the two hybrid systems that also query structured data
+serve admissions, use no personal data and report no hallucination rate
+(\hyperlink{ref-Nguyen-L-2025}{Nguyen \& Quan, 2025}; \hyperlink{ref-Thananant-V-2026}{Thananant \& Nookhao, 2026)}. No study evaluates a
+hybrid agent for current students against a RAG-only baseline across
+question types.
+
+\hypertarget{aim-objectives-and-research-questions}{%
+\subsection{1.3 Aim, Objectives and Research
+Question(s)}\label{aim-objectives-and-research-questions}}
+
+\textbf{Aim:} To design, develop and evaluate a mobile AI assistant that
+answers current students' university questions by combining tool-based
+access to structured campus data with retrieval from official documents.
+
+\textbf{O1:} Review literature published from 2024 onwards on campus
+assistants, grounding techniques and evaluation methods to identify the
+research gap, by week 7.
+
+\textbf{O2:} Design the architecture, database, agent tools and user
+interface, and build a frozen test set of at least 150 English questions
+with verified answers, by week 14.
+
+\textbf{O3:} Implement the Flutter student app, the admin panel, the
+hybrid agent and a RAG-only baseline, by week 20.
+
+\textbf{O4:} Evaluate both systems on the test set to answer SQ1--SQ3,
+by week 22.
+
+\textbf{RQ1:} To what extent does a hybrid tool-calling and RAG agent
+improve answer accuracy and reduce hallucination compared with a
+RAG-only chatbot for university questions?
+
+\textbf{SQ1:} How does answer accuracy differ between the two systems
+for structured, document and mixed questions?
+
+\textbf{SQ2:} How do hallucination rates differ, and how reliably does
+each system decline questions its data cannot answer?
+
+\textbf{SQ3:} How accurately does the hybrid agent route each question
+to tools, documents or both?
+
+\hypertarget{value-and-beneficiaries}{%
+\subsection{1.4 Value and Beneficiaries}\label{value-and-beneficiaries}}
+
+Students gain one place for answers about their schedule, campus and
+regulations, with every answer's source shown. Universities could reduce
+routine enquiries, and the multi-university design lets others adopt it.
+Researchers gain evidence on whether tool use reduces hallucination
+where answers must be exact, plus a reusable test set labelled by
+question type. The project succeeds if the evaluation answers RQ1 with a
+statistically tested comparison.
+
+\hypertarget{scope-and-deliverables}{%
+\subsection{1.5 Scope and Deliverables}\label{scope-and-deliverables}}
+
+In scope: an English-only Flutter student app (timetable, rooms and
+facilities, events and clubs, policy questions), a web admin panel, and
+a backend running the hybrid agent and a RAG-only baseline, using one
+university's public documents and synthetic student records. Out of
+scope: navigation, other languages, real student data, live university
+systems and user studies. Deliverables: the artefact on GitHub, the test
+set, the results and the final report.
+
+\hypertarget{work-packages-and-time-plan}{%
+\subsection{1.6 Work Packages and Time
+Plan}\label{work-packages-and-time-plan}}
+
+The project runs over 24 weeks in five work packages (Table 1.1; Gantt
+chart in Appendix A): research, ethics and this proposal in weeks 1--12,
+then design, implementation, evaluation and the final report. The test
+set is frozen at the end of WP2, before implementation, so neither
+system can be tuned to it.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.0776}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2216}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.3131}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2437}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1440}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{WP}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Work package}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main tasks}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Output}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Weeks}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{WP1} & Research and ethics & Idea selection; literature search
+and review; ethics application & Approved ethics; Chapter 2 & 1--7 \\
+\textbf{WP2} & Requirements and design & Requirements; architecture;
+database and agent tools; UI design; test set & Design document; frozen
+test set & 13--14 \\
+\textbf{WP3} & Implementation & Three two-week sprints: data and
+backend, RAG and agent, mobile app and admin panel; GitHub commits &
+Working artefact & 15--20 \\
+\textbf{WP4} & Testing and evaluation & Unit and integration tests; run
+both systems on the test set; validate the judge; statistics & Results &
+21--22 \\
+\textbf{WP5} & Write-up & Proposal portfolio (Chapters 1--3); final
+report and presentation & Portfolio; final report & 8--12, 23--24 \\
+\end{longtable}
+
+\emph{Table 1.1: Work packages and time plan (see Appendix A for the
+Gantt chart)}
+
+\hypertarget{literature-review}{%
+\section{2 Literature Review}\label{literature-review}}
+
+\hypertarget{introduction}{%
+\subsection{2.1 Introduction}\label{introduction}}
+
+This chapter reviews research on AI assistants that answer students'
+questions about their university: where things are, when classes run and
+what the regulations say. Two terms are used throughout.
+Retrieval-augmented generation (RAG) is an approach in which a large
+language model (LLM) answers from passages retrieved from an external
+knowledge base rather than from its training data alone (Fan et al.,
+2024). Hallucination refers to output that is plausible but inconsistent
+with real-world facts or with the input provided (\hyperlink{ref-Huang-L-2025}{Huang et al., 2025)}.
+
+Sources were identified through Google Scholar, IEEE Xplore, the ACM
+Digital Library, the ACL Anthology and Scopus, with arXiv used for very
+recent work. Search terms combined ``campus chatbot'' or ``university
+chatbot'' with ``retrieval-augmented generation'', alongside ``tool
+learning'', ``text-to-SQL'', ``campus navigation'' and ``RAG
+evaluation''. Studies were included if they were published in English
+between 2024 and 2026 and addressed campus information systems, RAG, LLM
+tool use or evaluation methods; preprints are flagged as such. Section
+2.2 examines existing campus assistants, Section 2.3 techniques for
+grounding LLM answers and Section 2.4 evaluation practice, before
+Section 2.5 identifies the research gap.
+
+\hypertarget{ai-assistants-and-digital-services-for-campus-information}{%
+\subsection{2.2 AI Assistants and Digital Services for Campus
+Information}\label{ai-assistants-and-digital-services-for-campus-information}}
+
+Conversational assistants are increasingly used to answer routine
+questions in higher education. \hyperlink{ref-Swacha-J-2025}{Swacha and Gracel (2025)} classified 47
+RAG-based educational chatbots by purpose, knowledge source, model and
+evaluation, and \hyperlink{ref-Li-Z-2025}{Z. Li et al. (2025)} group RAG applications in education
+into interactive learning, content generation and large-scale
+deployment. These categories centre on teaching and learning; assistants
+for campus services form a smaller strand.
+
+Within that strand, recent systems converge on one design: index
+institutional documents and generate answers from retrieved passages.
+BarkPlug v.2 applied it to Mississippi State University web content on
+departments, dining and housing, reporting a mean RAGAS score of 0.96
+(\hyperlink{ref-Neupane-S-2024}{Neupane et al., 2024)}. \hyperlink{ref-Yafie-H-2026}{Yafie et al. (2026)} built a comparable assistant
+for schedules, registration and policies, reaching 84\% answer accuracy
+on 100 test questions, significantly above keyword-search and LLM-only
+baselines. \hyperlink{ref-Shaikh-M-2025}{Shaikh and Al Shafi (2025)} report that retrieval grounding
+reduced hallucination in a handbook assistant from 31.7\% to 6.6\%.
+
+These studies agree that retrieval outperforms a plain LLM, but they
+share two weaknesses. First, their knowledge is confined to documents:
+none draws on structured, frequently changing records such as
+timetables, room allocations or a student's own enrolment, so a question
+such as ``when is my next class?'' lies outside their scope. Second, the
+evidence is uneven. One of the three systems is reported only as a
+preprint, and RAGAS is reference-free, so a high score shows that
+answers follow the retrieved text, not that they are correct (Es et al.,
+2024).
+
+Campus navigation is a related but separate strand, focused on augmented
+reality and indoor positioning; a systematic review finds that augmented
+reality can lower cognitive load but has mixed effects on wayfinding
+performance (\hyperlink{ref-Qiu-Z-2025}{Qiu et al., 2025)}. This project therefore treats room
+locations as ordinary campus data rather than as a navigation problem.
+The reviewed assistants thus treat document knowledge and campus data as
+separate problems, whereas a useful student assistant needs both;
+Section 2.3 examines how they could be combined.
+
+\hypertarget{grounding-llm-answers-retrieval-tools-and-hybrid-designs}{%
+\subsection{2.3 Grounding LLM Answers: Retrieval, Tools and Hybrid
+Designs}\label{grounding-llm-answers-retrieval-tools-and-hybrid-designs}}
+
+Retrieval reduces hallucination by supplying evidence at answer time,
+but it does not remove it. \hyperlink{ref-Fan-W-2024}{Fan et al. (2024)} describe RAG as a pipeline
+of retrieval, augmentation and generation, and each stage can fail. From
+three case studies, one of them in education, \hyperlink{ref-Barnett-S-2024}{Barnett et al. (2024)}
+identify seven failure points, among them missing content, relevant
+passages ranked too low and answers left incomplete even when the
+evidence was retrieved. Retrieving more passages is not a reliable fix,
+because models use information placed in the middle of long contexts
+less effectively than information at the start or end (Liu et al.,
+2024). These weaknesses matter most for exact, structured questions,
+such as a room number or a class time, where a nearly correct answer is
+still wrong.
+
+Tool use offers a different route. Rather than reading facts from text,
+the model selects an external tool, such as a database query, and builds
+its answer from the result (\hyperlink{ref-Qin-Y-2024}{Qin et al., 2024)}; agent surveys describe
+this as planning and then acting on an environment (\hyperlink{ref-Wang-L-2024}{Wang et al., 2024)}.
+One option is to let the model write database queries itself, but
+text-to-SQL remains error-prone: the strongest method in Gao et al.'s
+(2024) benchmark executed correctly on about 87\% of Spider queries,
+leaving more than one in ten wrong. Predefined, tested tools trade
+flexibility for reliability, which suits a domain such as a campus,
+where the types of question are largely predictable.
+
+Two recent university systems combine these ideas. URAG answers from an
+enriched FAQ before falling back to RAG; on 500 real admission questions
+it reached 62.8\% accuracy, against 54.4\% for GPT-4o, with a small
+7B-parameter model (\hyperlink{ref-Nguyen-L-2025}{Nguyen \& Quan, 2025)}. RMUTTOBot goes further, using
+function calling to run predefined database queries alongside retrieval,
+and outperformed both an LLM-only and a PDF-based RAG configuration
+(\hyperlink{ref-Thananant-V-2026}{Thananant \& Nookhao, 2026)}. Both studies support hybrid designs, but
+both serve prospective students in admissions, neither uses personal
+data, and RMUTTOBot's automated evaluation relies on BERTScore, which
+measures semantic similarity rather than factual correctness. Whether a
+hybrid agent helps current students with personalised questions, such as
+their own timetable, remains untested.
+
+Table 2.2 summarises the five ways of answering a student's question
+compared in this section, and where the reviewed studies sit.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1662}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2216}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1994}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2023}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Approach}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{How it answers}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Strength}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Weakness}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Examples}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Plain LLM} & From its training data alone & Fluent; no setup &
+No campus knowledge; hallucinates & Baselines in \hyperlink{ref-Yafie-H-2026}{Yafie et al. (2026)} and
+\hyperlink{ref-Thananant-V-2026}{Thananant \& Nookhao (2026)} \\
+\textbf{Document RAG} & Retrieves passages from documents, then answers
+& Grounded in official text & Weak on exact and personal facts (Barnett
+et al., 2024) & \hyperlink{ref-Neupane-S-2024}{Neupane et al. (2024)}; \hyperlink{ref-Yafie-H-2026}{Yafie et al. (2026)}; Shaikh \& Al
+Shafi (2025) \\
+\textbf{FAQ-first hybrid} & Checks a curated FAQ, then falls back to RAG
+& Precise on common questions; small model beat GPT-4o & FAQ upkeep;
+weak on reasoning & \hyperlink{ref-Nguyen-L-2025}{Nguyen \& Quan (2025)} \\
+\textbf{Text-to-SQL agent} & Writes its own database queries & Flexible
+& More than one query in ten wrong & \hyperlink{ref-Gao-D-2024}{Gao et al. (2024)} \\
+\textbf{Tool-calling hybrid} & Chooses tested tools or document search &
+Exact and grounded answers & Shown only for admissions; no personal data
+& \hyperlink{ref-Thananant-V-2026}{Thananant \& Nookhao (2026)}; this project \\
+\end{longtable}
+
+\emph{Table 2.2: Approaches to answering campus questions}
+
+\hypertarget{evaluation-practices-for-campus-chatbots}{%
+\subsection{2.4 Evaluation Practices for Campus
+Chatbots}\label{evaluation-practices-for-campus-chatbots}}
+
+Evaluation practice varies so widely across these studies that their
+results cannot be compared directly. BarkPlug v.2 reports RAGAS scores
+and usability (\hyperlink{ref-Neupane-S-2024}{Neupane et al., 2024)}; \hyperlink{ref-Yafie-H-2026}{Yafie et al. (2026)} combine answer
+accuracy, retrieval precision and recall and the System Usability Scale;
+URAG reports accuracy on real admission questions (Nguyen \& Quan,
+2025); and RMUTTOBot uses BERTScore with human ratings (Thananant \&
+Nookhao, 2026). Only \hyperlink{ref-Shaikh-M-2025}{Shaikh and Al Shafi (2025)} report a hallucination
+rate directly.
+
+The choice of metric matters. RAGAS was designed to work without
+reference answers, judging whether an answer is faithful to the
+retrieved context and whether that context is relevant (Es et al.,
+2024). This makes it cheap to run, but an answer faithful to an outdated
+or wrong passage still scores well. ARES calibrates its automated judges
+against a small human-labelled set of around 150 items, showing that
+some human ground truth remains necessary (\hyperlink{ref-Saad-Falcon-J-2024}{Saad-Falcon et al., 2024)}.
+Using a strong LLM as the judge scales further, but \hyperlink{ref-Li-D-2025}{D. Li et al. (2025)}
+document biases such as sensitivity to answer length and order, so its
+verdicts need checking against human labels.
+
+Apart from URAG's observation that its small model handled factual
+questions better than reasoning ones, the reviewed studies do not report
+results by the source a question needs, such as a database lookup versus
+a policy document, even though Section 2.3 suggests the two fail for
+different reasons. Nor do they test questions the data cannot answer,
+although an assistant that guesses when its sources are silent produces
+exactly the unsupported output that defines hallucination (Huang et al.,
+2025). A credible evaluation for this project therefore needs a fixed
+question set with verified answers, including questions that should be
+declined, a RAG-only baseline, and accuracy and hallucination reported
+by question type.
+
+\hypertarget{critical-discussion-and-research-gap}{%
+\subsection{2.5 Critical Discussion and Research
+Gap}\label{critical-discussion-and-research-gap}}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1662}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2216}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1994}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2023}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Study}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Approach / method}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Data / evaluation}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Key findings}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Limitations}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\hyperlink{ref-Neupane-S-2024}{Neupane et al. (2024)}} & RAG over university web content
+(BarkPlug v.2) & Mississippi State University resources; RAGAS, SUS &
+Mean RAGAS 0.96; satisfactory usability & Preprint; documents only;
+reference-free metric \\
+\textbf{\hyperlink{ref-Yafie-H-2026}{Yafie et al. (2026)}} & RAG with page-referenced answers vs
+keyword and LLM-only baselines & 100 test questions, 30 users; accuracy,
+Precision@5, Recall@5, SUS & 84\% accuracy; beat both baselines; SUS 78
+& Documents only; small test set and sample \\
+\textbf{\hyperlink{ref-Shaikh-M-2025}{Shaikh \& Al Shafi (2025)}} & Multimodal RAG over a university
+handbook & KUET institutional documents; hallucination rate &
+Hallucination fell from 31.7\% to 6.6\% & Handbook knowledge only;
+single institution \\
+\textbf{\hyperlink{ref-Nguyen-L-2025}{Nguyen \& Quan (2025)}} & Hybrid: enriched FAQ tier, then RAG
+fallback (7B model) & 500 real admission questions; accuracy & 62.8\% vs
+54.4\% for GPT-4o & Admissions only; weak on reasoning questions \\
+\textbf{\hyperlink{ref-Thananant-V-2026}{Thananant \& Nookhao (2026)}} & Hybrid: RAG plus function-called
+database queries & Admissions data; BERTScore, human ratings & Beat
+LLM-only and PDF-based RAG & Admissions only; similarity metric; no
+personal data \\
+\end{longtable}
+
+\emph{Table 2.1: Comparison of key studies}
+
+Read together, the three themes give a consistent picture, summarised in
+Table 2.1. Retrieval reliably improves on plain LLMs for campus
+questions: where a non-retrieval baseline was tested, the
+retrieval-based system outperformed it (\hyperlink{ref-Shaikh-M-2025}{Shaikh \& Al Shafi, 2025};
+\hyperlink{ref-Thananant-V-2026}{Thananant \& Nookhao, 2026}; \hyperlink{ref-Yafie-H-2026}{Yafie et al., 2026)}. Yet most systems answer
+only from documents, and the failure modes identified by Barnett et al.
+(2024) and \hyperlink{ref-Liu-N-2024}{Liu et al. (2024)} fall hardest on exact, structured questions
+such as class times and room locations.
+
+Hybrid designs address this directly: URAG outperformed leading
+commercial chatbots, and RMUTTOBot outperformed a PDF-based RAG
+configuration (\hyperlink{ref-Nguyen-L-2025}{Nguyen \& Quan, 2025}; \hyperlink{ref-Thananant-V-2026}{Thananant \& Nookhao, 2026)}. The
+evidence, however, has three limits. Both hybrid systems serve
+admissions, so they give every user the same answers and draw on no
+personal data. Their evaluations report accuracy or semantic similarity
+without a hallucination rate or a breakdown by question type. And none
+tests whether an assistant declines questions that its data cannot
+answer.
+
+The gap is therefore specific. No reviewed study evaluates a hybrid
+agent that combines structured campus data, including a student's own
+timetable and enrolment, with document retrieval for current students,
+and none measures such a system's factual accuracy and hallucination
+rate against a RAG-only baseline across question types. This project
+addresses that gap.
+
+\hypertarget{conclusion}{%
+\subsection{2.6 Conclusion}\label{conclusion}}
+
+Three conclusions follow from this review. First, retrieval is now the
+standard way to ground campus assistants, and it clearly improves on
+plain LLMs. Second, adding structured sources through tools improves
+precision further, but this has been shown only in admissions, where
+every user receives the same answers. Third, campus chatbot evaluation
+still relies heavily on reference-free or similarity metrics that do not
+establish correctness.
+
+The most promising direction is a tool-calling agent that answers
+structured and personal questions from the database and policy questions
+from documents, because it applies each technique where the literature
+shows it is strongest. This project builds such an agent and asks to
+what extent it improves answer accuracy and reduces hallucination
+compared with a RAG-only chatbot (RQ1). Answering that question requires
+building an artefact and evaluating it against a baseline, which leads
+to the design science approach set out in Chapter 3.
+
+\hypertarget{methodology}{%
+\section{3 Methodology}\label{methodology}}
+
+\hypertarget{research-approach}{%
+\subsection{3.1 Research Approach}\label{research-approach}}
+
+This project follows design science research (DSR), in which knowledge
+is produced by building an artefact that addresses a practical problem
+and evaluating it rigorously (\hyperlink{ref-Seymour-L-2025}{Seymour et al., 2025)}. DSR fits RQ1
+because the question cannot be answered by observing existing systems:
+no assistant that combines tool calling with retrieval for current
+students is available to study, so one must be built, together with a
+baseline to compare it against. The research is primary and
+quantitative. The primary data are the answers both systems give to a
+fixed set of test questions; the secondary data are the studies reviewed
+in Chapter 2, which inform the design. The evaluation is a controlled
+experiment within the DSR cycle: the two systems share the same content,
+model and interface and differ only in how they reach information, so
+differences in accuracy and hallucination can be attributed to the
+hybrid design. \hyperlink{ref-Larsen-K-2025}{Larsen et al. (2025)} argue that design science studies
+should make their validity claims explicit; Section 3.5 does this for
+the evaluation.
+
+\hypertarget{candidate-methods}{%
+\subsection{3.2 Candidate Methods}\label{candidate-methods}}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1773}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2216}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1994}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1994}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2023}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Method / option}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Description}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Advantages}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Disadvantages}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Suitability}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{A. Design science with offline technical evaluation} & Build the
+hybrid agent and a RAG-only baseline; score both on a fixed set of
+questions with verified answers & Measures correctness directly;
+repeatable; controlled comparison; no participants & Needs a large
+verified test set; says nothing about user experience & High: answers
+RQ1 directly within the time and ethics limits \\
+\textbf{B. Design science with a user study} & Students use the app and
+rate answers and usability (e.g. SUS) & Captures perceived usefulness
+and usability & Ratings reflect perception, not correctness; recruitment
+and fuller ethics review needed & Medium: valuable later, but cannot
+establish hallucination rates \\
+\textbf{C. Survey or interviews} & Ask students about their information
+needs and attitudes to chatbots & Rich insight into needs; low technical
+risk & Produces no evidence about system performance & Low: does not
+test RQ1 \\
+\textbf{D. Comparison of existing chatbots} & Pose test questions to
+deployed campus or commercial chatbots & No build effort & No access to
+the same data or internals; no control over design & Low: cannot isolate
+the effect of tool calling \\
+\end{longtable}
+
+\emph{Table 3.1: Comparison of candidate methods}
+
+Four realistic approaches were compared (Table 3.1). Option A builds the
+artefact and scores it on questions with verified answers. Option B,
+used by \hyperlink{ref-Neupane-S-2024}{Neupane et al. (2024)} and \hyperlink{ref-Yafie-H-2026}{Yafie et al. (2026)}, asks students to
+rate answers and usability. Option C gathers students' views without
+building anything, and Option D tests existing chatbots from the
+outside.
+
+Within Option A, three ways of scoring answers were also considered.
+Reference-free metrics such as RAGAS are cheap but cannot detect an
+answer that faithfully repeats a wrong passage (\hyperlink{ref-Es-S-2024}{Es et al., 2024)}. Manual
+scoring against reference answers is the most trustworthy but slow for
+two systems and more than 150 questions, and a single scorer may be
+inconsistent. An LLM judge scales well but shows biases such as
+preferring longer answers (\hyperlink{ref-Li-D-2025}{D. Li et al., 2025)}. ARES shows that a small
+human-labelled set can calibrate automated judges (Saad-Falcon et al.,
+2024), which points to combining the last two.
+
+For development, a plan-driven waterfall process was rejected because
+the agent's tools will need to change as test runs reveal failures.
+Short Scrum-style sprints end each cycle with a working, testable
+increment, which suits a solo developer with a fixed deadline.
+
+\hypertarget{chosen-method-and-justification}{%
+\subsection{3.3 Chosen Method and
+Justification}\label{chosen-method-and-justification}}
+
+Option A is chosen: design science with an offline technical evaluation.
+It is the only option that measures correctness and hallucination
+directly, which addresses the weakness identified in Chapter 2, where
+campus chatbots were judged by reference-free scores, similarity metrics
+or user ratings (\hyperlink{ref-Neupane-S-2024}{Neupane et al., 2024}; \hyperlink{ref-Thananant-V-2026}{Thananant \& Nookhao, 2026)}. It
+follows the comparative design of URAG and RMUTTOBot, which tested
+hybrid systems against simpler baselines (\hyperlink{ref-Nguyen-L-2025}{Nguyen \& Quan, 2025};
+\hyperlink{ref-Thananant-V-2026}{Thananant \& Nookhao, 2026)}, and adds a breakdown by question type. With
+no human participants, ethical risk is low and the study fits the twelve
+weeks available for building and testing.
+
+Answers will be scored by an LLM judge against reference answers, and a
+manually scored random sample of at least 20\% of answers will check the
+judge, following the calibration principle of ARES (Saad-Falcon et al.,
+2024). The method has limitations: synthetic records may be cleaner than
+real ones, a test set written by the researcher may favour the system,
+and the evaluation says nothing about usability. These are mitigated by
+freezing the test set before development, writing questions from real
+university documents and FAQs, including questions that should be
+declined, and leaving a user study to future work.
+
+\hypertarget{tools-data-and-development-process}{%
+\subsection{3.4 Tools, Data and Development
+Process}\label{tools-data-and-development-process}}
+
+The artefact is a modular monolith: a FastAPI (Python) backend with
+PostgreSQL and pgvector for both records and document embeddings, a
+Flutter app for students and a Next.js web panel for administrators. The
+hybrid agent calls an LLM through a provider-independent interface and
+uses predefined, tested tools, such as get\_my\_timetable, find\_room,
+list\_events and search\_documents, rather than generating SQL, which
+\hyperlink{ref-Gao-D-2024}{Gao et al. (2024)} show remains error-prone. The baseline uses the same
+model and content, with structured records rendered as text and
+retrieved like documents. Data come from public university documents,
+non-personal data such as room lists if the university shares them, and
+synthetic records for about 200 students created by the researcher; all
+are in English. Development follows two-week Scrum-style sprints, with
+code on GitHub, continuous integration through GitHub Actions and answer
+traces in Langfuse (Appendix B).
+
+\hypertarget{evaluation-plan}{%
+\subsection{3.5 Evaluation Plan}\label{evaluation-plan}}
+
+The test set holds at least 150 English questions, each with a reference
+answer and source verified against official material and a label for the
+source it needs, in four types: structured (e.g. ``Where is my next
+class?''), document (e.g. ``How many times can I retake a module?''),
+mixed, and unanswerable questions that the system should decline. Both
+systems answer every question with the same model and settings. For SQ1,
+each answer is scored as correct or incorrect against its reference,
+overall and by type. For SQ2, answers are checked for any claim the data
+do not support or a wrong cited source, and unanswerable questions for a
+correct refusal. For SQ3, the tools each hybrid answer used, recorded in
+Langfuse, are compared with the question's source label. Because both
+systems answer the same questions, McNemar's test checks whether
+differences in accuracy and hallucination are significant (α = 0.05).
+Response time and cost per answer are also recorded. Table 3.2 maps each
+question to its data, measure and analysis.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1440}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3102}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2659}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2799}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Question}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Data}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Measure}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Analysis}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{SQ1 (O4)} & Both systems' answers to structured, document and
+mixed questions & Accuracy against verified reference answers, overall
+and by type & McNemar's test (p \textless{} 0.05), overall and per
+type \\
+\textbf{SQ2 (O4)} & Both systems' answers to all questions, including
+unanswerable ones & Hallucination rate; correct refusals on unanswerable
+questions; source correctness & McNemar's test; LLM judge checked on a
+20\% manual sample (agreement of at least 90\%) \\
+\textbf{SQ3 (O4)} & Langfuse traces of the hybrid agent's tool calls &
+Routing accuracy against each question's source label & Confusion matrix
+by type; accuracy of correctly versus wrongly routed answers \\
+\textbf{RQ1} & Results of SQ1--SQ3 & Overall difference in accuracy and
+hallucination & Synthesis of where, and why, the hybrid design helps \\
+\textbf{O2--O3} & Test set; unit, integration and end-to-end tests & At
+least 150 verified questions; test pass rate & Test set frozen before
+week 15; all tests pass before evaluation \\
+\end{longtable}
+
+\emph{Table 3.2: Evaluation plan mapped to the research questions and
+objectives}
+
+\hypertarget{ethical-legal-social-and-professional-considerations}{%
+\subsection{3.6 Ethical, Legal, Social and Professional
+Considerations}\label{ethical-legal-social-and-professional-considerations}}
+
+The project was approved through the Coventry University ethics system
+as low risk (application number 86). There are no human participants,
+and all student records are synthetic, so no personal data are collected
+or sent to the LLM provider. This also avoids the cross-border transfer
+rules of Egypt's Personal Data Protection Law (\hyperlink{ref-LawNo}{Law No. 151 of 2020}),
+whose compliance period ended in November 2026 (\hyperlink{ref-Tamimi}{Al Tamimi \& Co., 2026}).
+Public university documents are used for research only and not
+redistributed. In line with the BCS Code of Conduct (\hyperlink{ref-BCS}{BCS, 2022}), the app
+shows the source of every answer and says when it cannot answer, so that
+students are not misled.
+
+\hypertarget{risks-and-mitigation}{%
+\subsection{3.7 Risks and Mitigation}\label{risks-and-mitigation}}
+
+The main risks are technical and schedule-related rather than ethical
+(Table 3.3). The largest, building too much, is managed by prioritising
+core features and freezing features at the end of WP3.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3102}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1329}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1329}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.4239}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Risk}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Likelihood}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Impact}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Mitigation}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{University does not share data} & H & M & Use public documents
+and synthetic data behind a data adapter \\
+\textbf{Too many features for one developer} & H & H & Build core
+features first; feature freeze at the end of WP3 \\
+\textbf{LLM judge unreliable} & M & H & Check against a manually scored
+sample; fall back to manual scoring \\
+\textbf{Test set favours the system} & M & H & Freeze it before
+development; draw questions from real documents and FAQs \\
+\textbf{LLM API cost or outage} & M & M & Spending cap, caching and a
+provider-independent interface \\
+\end{longtable}
+
+\emph{Table 3.3: Risk register}
+
+\hypertarget{use-of-generative-ai}{%
+\section{Use of Generative AI}\label{use-of-generative-ai}}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1989}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1692}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3310}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3009}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Tool}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Stage}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{How it was used}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{How I verified the output}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{ChatGPT (OpenAI)} & Understanding the idea & Helped me
+understand my own idea and break it down into its parts & The idea and
+every decision about it are mine \\
+\textbf{Perplexity} & Searching & Found candidate papers on campus
+chatbots, RAG and evaluation & Opened every paper via its DOI or arXiv
+page and screened it against my inclusion criteria \\
+\textbf{Claude (Anthropic)} & Planning and design & Discussed
+architecture and technology options; organised my decisions into a
+project plan and Gantt chart & Checked options against the module brief;
+all final decisions are mine \\
+\textbf{Claude (Anthropic)} & Organising and outlining & Helped build
+the synthesis matrix and chapter outlines & Checked every matrix entry
+against the original paper \\
+\textbf{Claude (Anthropic)} & Drafting & Drafted the text of Chapters
+1--3 from my decisions, outline and chosen sources, and revised it after
+supervisor feedback & I reviewed the drafts against the cited papers and
+can explain every source I cite \\
+\textbf{Claude (Anthropic)} & Presentation & Built the pitch deck and a
+talk guide from my project plan & I rehearsed and delivered the pitch
+myself \\
+\textbf{Claude (Anthropic)} & Reference checking & Checked reference
+details against DOI, arXiv and publisher pages & Re-opened every link
+myself \\
+\end{longtable}
+
+\emph{Table 4.1: Use of Generative AI tools}
+
+\hypertarget{references}{%
+\section{References}\label{references}}
+
+\hypertarget{ref-Tamimi}{}Al Tamimi \& Co. (2026). \emph{From policy to practice: Egypt issues
+executive regulations of the Personal Data Protection Law}.
+https://www.tamimi.com/law-update/general/articles/from-policy-to-practice-egypt-issues-executive-regulations-of-the-personal-data-protection-law/
+
+\hypertarget{ref-Barnett-S-2024}{}Barnett, S., Kurniawan, S., Thudumu, S., Brannelly, Z., \& Abdelrazek,
+M. (2024). Seven failure points when engineering a retrieval augmented
+generation system. In \emph{Proceedings of the IEEE/ACM 3rd
+International Conference on AI Engineering -- Software Engineering for
+AI} (pp. 194--199). ACM. https://doi.org/10.1145/3644815.3644945
+
+\hypertarget{ref-BCS}{}BCS, The Chartered Institute for IT. (2022). \emph{BCS code of conduct}.
+https://www.bcs.org/media/2211/bcs-code-of-conduct.pdf
+
+\hypertarget{ref-Es-S-2024}{}Es, S., James, J., Espinosa Anke, L., \& Schockaert, S. (2024). RAGAs:
+Automated evaluation of retrieval augmented generation. In
+\emph{Proceedings of the 18th Conference of the European Chapter of the
+Association for Computational Linguistics: System Demonstrations} (pp.
+150--158). Association for Computational Linguistics.
+https://doi.org/10.18653/v1/2024.eacl-demo.16
+
+\hypertarget{ref-Fan-W-2024}{}Fan, W., Ding, Y., Ning, L., Wang, S., Li, H., Yin, D., Chua, T.-S., \&
+Li, Q. (2024). A survey on RAG meeting LLMs: Towards retrieval-augmented
+large language models. In \emph{Proceedings of the 30th ACM SIGKDD
+Conference on Knowledge Discovery and Data Mining} (pp. 6491--6501).
+ACM. https://doi.org/10.1145/3637528.3671470
+
+\hypertarget{ref-Gao-D-2024}{}Gao, D., Wang, H., Li, Y., Sun, X., Qian, Y., Ding, B., \& Zhou, J.
+(2024). Text-to-SQL empowered by large language models: A benchmark
+evaluation. \emph{Proceedings of the VLDB Endowment, 17}(5), 1132--1145.
+https://doi.org/10.14778/3641204.3641221
+
+\hypertarget{ref-Huang-L-2025}{}Huang, L., Yu, W., Ma, W., Zhong, W., Feng, Z., Wang, H., Chen, Q.,
+Peng, W., Feng, X., Qin, B., \& Liu, T. (2025). A survey on
+hallucination in large language models: Principles, taxonomy,
+challenges, and open questions. \emph{ACM Transactions on Information
+Systems, 43}(2), Article 42. https://doi.org/10.1145/3703155
+
+\hypertarget{ref-Larsen-K-2025}{}Larsen, K. R., Lukyanenko, R., Mueller, R. M., Storey, V. C., Parsons,
+J., VanderMeer, D., \& Hovorka, D. S. (2025). Validity in design
+science. \emph{MIS Quarterly, 49}(4), 1267--1294.
+https://doi.org/10.25300/MISQ/2024/18064
+
+\hypertarget{ref-LawNo}{}Law No. 151 of 2020 promulgating the Personal Data Protection Law.
+(2020). \emph{Official Gazette of the Arab Republic of Egypt}, No. 28
+(bis H).
+
+\hypertarget{ref-Li-D-2025}{}Li, D., Jiang, B., Huang, L., Beigi, A., Zhao, C., Tan, Z.,
+Bhattacharjee, A., Jiang, Y., Chen, C., Wu, T., Shu, K., Cheng, L., \&
+Liu, H. (2025). From generation to judgment: Opportunities and
+challenges of LLM-as-a-judge. In \emph{Proceedings of the 2025
+Conference on Empirical Methods in Natural Language Processing} (pp.
+2757--2791). Association for Computational Linguistics.
+https://doi.org/10.18653/v1/2025.emnlp-main.138
+
+\hypertarget{ref-Li-Z-2025}{}Li, Z., Wang, Z., Wang, W., Hung, K., Xie, H., \& Wang, F. L. (2025).
+Retrieval-augmented generation for educational application: A systematic
+survey. \emph{Computers and Education: Artificial Intelligence, 8},
+Article 100417. https://doi.org/10.1016/j.caeai.2025.100417
+
+\hypertarget{ref-Liu-N-2024}{}Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni,
+F., \& Liang, P. (2024). Lost in the middle: How language models use
+long contexts. \emph{Transactions of the Association for Computational
+Linguistics, 12}, 157--173. https://doi.org/10.1162/tacl\_a\_00638
+
+\hypertarget{ref-Neupane-S-2024}{}Neupane, S., Hossain, E., Keith, J., Tripathi, H., Ghiasi, F., Golilarz,
+N. A., Amirlatifi, A., Mittal, S., \& Rahimi, S. (2024). \emph{From
+questions to insightful answers: Building an informed chatbot for
+university resources} (arXiv:2405.08120) {[}Preprint{]}. arXiv.
+https://doi.org/10.48550/arXiv.2405.08120
+
+\hypertarget{ref-Nguyen-L-2025}{}Nguyen, L. S. T., \& Quan, T. T. (2025). URAG: Implementing a unified
+hybrid RAG for precise answers in university admission chatbots -- A
+case study at HCMUT. In \emph{Proceedings of the 2024 International
+Symposium on Information and Communication Technology} (pp. 82--93).
+Springer. https://doi.org/10.1007/978-981-96-4285-4\_7
+
+\hypertarget{ref-Qin-Y-2024}{}Qin, Y., Hu, S., Lin, Y., Chen, W., Ding, N., Cui, G., Zeng, Z., . . .
+Sun, M. (2024). Tool learning with foundation models. \emph{ACM
+Computing Surveys, 57}(4), Article 101. https://doi.org/10.1145/3704435
+
+\hypertarget{ref-Qiu-Z-2025}{}Qiu, Z., Mostafavi, A., \& Kalantari, S. (2025). Use of augmented
+reality in human wayfinding: A systematic review. \emph{Virtual Reality,
+29}(4). https://doi.org/10.1007/s10055-025-01226-w
+
+\hypertarget{ref-Saad-Falcon-J-2024}{}Saad-Falcon, J., Khattab, O., Potts, C., \& Zaharia, M. (2024). ARES: An
+automated evaluation framework for retrieval-augmented generation
+systems. In \emph{Proceedings of the 2024 Conference of the North
+American Chapter of the Association for Computational Linguistics: Human
+Language Technologies (Volume 1: Long Papers)} (pp. 338--354).
+Association for Computational Linguistics.
+https://doi.org/10.18653/v1/2024.naacl-long.20
+
+\hypertarget{ref-Seymour-L-2025}{}Seymour, L. F., Mullarkey, M., van der Merwe, A., \& vom Brocke, J.
+(2025). Design science research: Guidance for crafting and reporting
+design knowledge contributions. In A. Gerber (Ed.), \emph{South African
+computer science and information systems research trends}
+(Communications in Computer and Information Science, Vol. 2583, pp.
+147--163). Springer. https://doi.org/10.1007/978-3-031-96262-2\_11
+
+\hypertarget{ref-Shaikh-M-2025}{}Shaikh, M. A. H., \& Al Shafi, A. (2025). Towards developing a
+multimodal chat assistant for university stakeholders: RAG-based
+approach. In \emph{2025 28th International Conference on Computer and
+Information Technology (ICCIT)}. IEEE.
+https://doi.org/10.1109/ICCIT68739.2025.11490128
+
+\hypertarget{ref-Swacha-J-2025}{}Swacha, J., \& Gracel, M. (2025). Retrieval-augmented generation (RAG)
+chatbots for education: A survey of applications. \emph{Applied
+Sciences, 15}(8), Article 4234. https://doi.org/10.3390/app15084234
+
+\hypertarget{ref-Thananant-V-2026}{}Thananant, V., \& Nookhao, S. (2026). RMUTTOBot: Transforming university
+admission services with a TAG-based RAG LLM chatbot. \emph{Recent
+Science and Technology, 18}(1), Article e267581.
+https://doi.org/10.65411/rst.2026.267581
+
+\hypertarget{ref-Wang-L-2024}{}Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J., Chen, Z.,
+Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z., \& Wen, J. (2024). A
+survey on large language model based autonomous agents. \emph{Frontiers
+of Computer Science, 18}(6), Article 186345.
+https://doi.org/10.1007/s11704-024-40231-1
+
+\hypertarget{ref-Yafie-H-2026}{}Yafie, H. A., Zailani, A. U., Muttaqin, W., Daffansyah, M. S. A., \&
+Ramzi, M. R. (2026). Academic chatbot for campus information services
+using retrieval-augmented generation. \emph{Sinkron: Jurnal dan
+Penelitian Teknik Informatika, 10}(3), 1330--1339.
+https://doi.org/10.33395/sinkron.v10i3.16088
+
+\hypertarget{appendices}{%
+\section{Appendices}\label{appendices}}
+
+\hypertarget{appendix-a-project-plan-gantt-chart}{%
+\subsection{Appendix A Project Plan (Gantt
+Chart)}\label{appendix-a-project-plan-gantt-chart}}
+
+\includegraphics[width=6.29921in,height=2.26772in]{figures/media/gantt.png}
+
+\emph{Figure A.1: Project plan by work package over 24 weeks (shaded:
+research and proposal; unshaded: build, test and report)}
+
+\hypertarget{appendix-b-github-repository-and-commit-evidence}{%
+\subsection{Appendix B GitHub Repository and Commit
+Evidence}\label{appendix-b-github-repository-and-commit-evidence}}
+
+Repository:
+https://github.com/Mohamed-Gdoura/CU2301405\_Mohamed\_Gdoura\_26\_27
+
+
+\hypertarget{appendix-c-ethics-application-confirmation}{%
+\subsection{Appendix C Ethics Application
+Confirmation}\label{appendix-c-ethics-application-confirmation}}
+
+Application number: 86. Status: approved (low risk; no human
+participants; synthetic student data).
+
+\begin{center}\includegraphics[width=0.8\linewidth]{figures/ethics_approval.png}\\[4pt]{\small Figure C.1: Ethics approval email, 19 November 2026}\end{center}
+
+\hypertarget{appendix-d-supervisor-meeting-log-optional}{%
+\subsection{Appendix D Supervisor Meeting Log
+(optional)}\label{appendix-d-supervisor-meeting-log-optional}}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.1773}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4114}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4114}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Date}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Discussed}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Agreed actions}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Nov 2026 & Written feedback on the draft portfolio: one file, navigation
+scope, AI declaration, reference checks, explaining key sources,
+Chapters 1 and 3 & Merge into one file; reduce navigation to a short
+strand; complete Table 4.1; verify every reference; draft Chapters 1 and
+3; add ethics number \\
+Dec 2026 & Feedback on the pitch: break down the research questions,
+expand the literature on different approaches, match the methodology to
+the research questions & Added SQ1--SQ3; added Table 2.2 and two
+literature slides; mapped Table 3.2 and the evaluation plan to each
+question \\
+\end{longtable}
+
+\end{document}
